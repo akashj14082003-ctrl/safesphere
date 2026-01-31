@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block title %}Home | SafeSphere{% endblock %}
+
+{% block content %}
+
+<div class="text-center p-5 mb-5 text-white"
+     style="background: linear-gradient(to right, #0d6efd, #0dcaf0); border-radius: 15px;">
+    <h1 class="fw-bold">Stay Safe. Stay Informed.</h1>
+    <p class="lead mt-3">
+        A complete pandemic response toolkit providing healthcare resources,
+        mental health support, and community help.
+    </p>
+    <a href="/community/" class="btn btn-light btn-lg mt-3">Explore Community Help</a>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-3 mb-3">
+        <div class="card p-4 shadow-sm h-100">
+            <h5>📰 Info Hub</h5>
+            <p>Verified pandemic updates</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-4 shadow-sm h-100">
+            <h5>🏥 Healthcare</h5>
+            <p>Hospitals & helplines</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-4 shadow-sm h-100">
+            <h5>🧠 Mental Health</h5>
+            <p>Stress & emotional support</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-4 shadow-sm h-100">
+            <h5>🤝 Community</h5>
+            <p>Ask or offer help</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

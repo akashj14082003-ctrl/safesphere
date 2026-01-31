@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Healthcare | SafeSphere{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">🏥 Healthcare Resources</h2>
+
+<div class="row">
+    {% for r in resources %}
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 shadow-sm">
+            <h5>{{ r.name }}</h5>
+            <p><strong>Type:</strong> {{ r.resource_type }}</p>
+            <p><strong>Contact:</strong> {{ r.contact }}</p>
+            <p><strong>Location:</strong> {{ r.location }}</p>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
